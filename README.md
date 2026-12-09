@@ -291,7 +291,7 @@ The agreement references list is available [here][link-agreement-references].
 [img-npm]: https://badgen.net/npm/v/@socialgouv/kali-data?style=flat-square
 
 [link-license]: https://github.com/SocialGouv-OpenSource/kali-data/blob/master/LICENSE
-[link-npm]: https://www.npmjs.com/package/kali-data
+[link-npm]: https://www.npmjs.com/package/@socialgouv/kali-data
 
 [link-agreement-references]: https://github.com/SocialGouv-OpenSource/kali-data/blob/master/REFERENCES.md
 [link-aife-api]: https://developer.aife.economie.gouv.fr
