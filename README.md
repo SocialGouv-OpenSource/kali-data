@@ -2,7 +2,6 @@
 
 [![License][img-license]][link-license]
 [![NPM Version][img-npm]][link-npm]
-[![Code Coverage][img-coverage]][link-coverage]
 
 ---
 
@@ -288,16 +287,14 @@ The agreement references list is available [here][link-agreement-references].
 
 ---
 
-[img-coverage]: https://badgen.net/codecov/c/github/SocialGouv/kali-data?style=flat-square
-[img-license]: https://badgen.net/github/license/SocialGouv/kali-data?style=flat-square
+[img-license]: https://badgen.net/github/license/SocialGouv-OpenSource/kali-data?style=flat-square
 [img-npm]: https://badgen.net/npm/v/@socialgouv/kali-data?style=flat-square
 
-[link-coverage]: https://codecov.io/gh/SocialGouv/kali-data
-[link-license]: https://github.com/SocialGouv/kali-data/blob/master/LICENSE
+[link-license]: https://github.com/SocialGouv-OpenSource/kali-data/blob/master/LICENSE
 [link-npm]: https://www.npmjs.com/package/kali-data
 
-[link-agreement-references]: https://github.com/SocialGouv/kali-data/blob/master/REFERENCES.md
+[link-agreement-references]: https://github.com/SocialGouv-OpenSource/kali-data/blob/master/REFERENCES.md
 [link-aife-api]: https://developer.aife.economie.gouv.fr
 [link-dila-api-client]: https://github.com/SocialGouv/dila-api-client
-[link-typings]: https://github.com/SocialGouv/kali-data/blob/master/src/index.d.ts
+[link-typings]: https://github.com/SocialGouv-OpenSource/kali-data/blob/master/src/index.d.ts
 [link-unist]: https://github.com/syntax-tree/unist

@@ -41,13 +41,13 @@
         "data",
         "src"
     ],
-    "homepage": "https://github.com/SocialGouv/kali-data",
+    "homepage": "https://github.com/SocialGouv-OpenSource/kali-data",
     "license": "Apache-2.0",
     "main": "./src/index.js",
     "publishConfig": {
         "access": "public"
     },
-    "repository": "https://github.com/SocialGouv/kali-data.git",
+    "repository": "https://github.com/SocialGouv-OpenSource/kali-data.git",
     "scripts": {
         "data:check": "node -r esm ./scripts/check.js",
         "data:fetch": "node -r dotenv/config -r esm ./scripts/fetch.js dotenv_config_path=./.env",
