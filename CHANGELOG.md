@@ -1,3 +1,10 @@
+## [3.538.1](https://github.com/SocialGouv-OpenSource/kali-data/compare/v3.538.0...v3.538.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **readme:** point the npm badge to @socialgouv/kali-data ([0d6f924](https://github.com/SocialGouv-OpenSource/kali-data/commit/0d6f924c1cc1af394d3403cf81f797f72900ef82))
+
 # [3.538.0](https://github.com/SocialGouv/kali-data/compare/v3.537.0...v3.538.0) (2026-12-05)
 
 
