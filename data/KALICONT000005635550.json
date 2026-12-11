@@ -42626,6 +42626,132 @@
               }
             }
           ]
+        },
+        {
+          "type": "section",
+          "data": {
+            "cid": "KALITEXT000055221631",
+            "title": "Avenant du 22 septembre 2026 relatif aux temps préparatoires exceptionnels à la négociation « Classification »",
+            "id": "KALITEXT000055221631",
+            "etat": "VIGUEUR_NON_ETEN",
+            "modifDate": "2026-09-22"
+          },
+          "children": [
+            {
+              "type": "section",
+              "data": {
+                "cid": "KALISCTA000055221634",
+                "intOrdre": 524287,
+                "title": "Préambule",
+                "id": "KALISCTA000055221634",
+                "etat": "VIGUEUR_NON_ETEN"
+              },
+              "children": [
+                {
+                  "type": "article",
+                  "data": {
+                    "cid": "KALIARTI000055221645",
+                    "intOrdre": 524287,
+                    "id": "KALIARTI000055221645",
+                    "content": "<p align=\"left\">Depuis son origine, la convention collective nationale du personnel des prestataires de services s'est dotée de différents moyens mis à la disposition des organisations syndicales et patronales visant à faciliter le dialogue social au niveau de la branche.</p><p align=\"left\">En ce sens, par un dernier avenant du 24 mars 2026 à l'article 2 du texte de base, les partenaires sociaux ont notamment entendu renouveler des droits ouverts par l'avenant du 10 décembre 2024 aux représentants salariés participant à la négociation de la convention collective pour le compte des organisations syndicales représentatives.</p><p align=\"left\">D'une part, ces droits visent à faciliter la préparation des négociations paritaires, dans un contexte où l'évolution de la réglementation est de plus en plus régulière et sa complexité grandissante.</p><p align=\"left\">D'autre part, ces droits visent à donner plus de moyens aux représentants salariés titulaires de mandats de président d'instance paritaire de la branche, dans la mesure où l'exercice de telles fonctions suppose, le cas échéant, une mobilisation plus particulière dans l'intérêt collectif de la branche.</p><p align=\"left\">C'est en ce sens que des temps d'absence autorisée et rémunérée ont été convenus au titre de cet avenant.</p><p align=\"left\">Par ailleurs, depuis juillet 2025, les partenaires sociaux ont fait le choix de s'engager dans un projet de révision de la classification conventionnelle de la branche. Les travaux préparatoires à la négociation portant sur ce thème ont été menés sous l'égide de l'ANACT jusqu'en juin 2026, la branche ayant été accompagnée par un cabinet expert dans ce domaine.</p><p align=\"left\">Dans ce cadre et compte tenu de l'envergure desdits travaux, les signataires de l'avenant du 13 janvier 2026 ont entendu ouvrir, à titre dérogatoire et exceptionnel, jusqu'au 31 juillet 2026, des temps préparatoires complémentaires aux représentants de salariés représentant les organisations syndicales représentatives.</p><p align=\"left\">Ces travaux préparatoires à la négociation vont se poursuivre jusqu'au 31 décembre 2026.</p><p align=\"left\">C’est au vu de ce qui précède que les signataires ont convenu ce qui suit.</p>",
+                    "etat": "VIGUEUR_NON_ETEN",
+                    "lstLienModification": []
+                  }
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221635",
+                "num": "1er",
+                "intOrdre": 1048574,
+                "id": "KALIARTI000055221635",
+                "content": "<p align=\"left\"><br/>Le champ d'application du présent avenant est identique à celui de la convention nationale du personnel des prestataires de services dans le domaine du secteur tertiaire du 13 août 1999 tel que défini dans son article premier.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Champ d'application",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221636",
+                "num": "2",
+                "intOrdre": 1572861,
+                "id": "KALIARTI000055221636",
+                "content": "<p align=\"left\">À titre exceptionnel, temporaire et dérogatoire des temps préparatoires spécifiques visés dans l'avenant du 24 mars 2026 et des temps d'absence initialement prévus par l'article 2 du texte de base de la convention collective, le présent avenant vient renouveler les temps préparatoires complémentaires en lien avec ceux nécessités en vue de la négociation portant sur les classifications conventionnelles de branche.</p><p align=\"left\">Il est rappelé que ces travaux, toujours en cours à la date du présent avenant, ont été menés sous l'égide de l'ANACT jusqu'en juin 2026 et que des points d'information sur l'avancement de ces travaux sont réalisés mensuellement en CPPNI.</p><p align=\"left\">Ces travaux préparatoires à la négociation sont menés dans le cadre de groupes techniques paritaires (GTP) sectoriels, ou transverses, et vont en principe se poursuivre jusqu'en décembre 2026.</p><p align=\"left\">Ces temps préparatoires complémentaires sont d'une demi-journée par groupe technique paritaire (GTP) pour chaque représentant d'une organisation syndicale représentative présent au(x)dit(s) GTP, étant rappelé qu'il ne peut y avoir qu'un seul représentant par organisation syndicale représentative par GTP.</p><p align=\"left\">Les représentants des organisations syndicales représentatives aux GTP concernés sont identifiés par l'OS auprès du secrétariat technique.</p><p align=\"left\">Ces derniers, pour bénéficier des présentes dispositions, informeront leur employeur dans un délai raisonnable de leurs absences au titre des temps préparatoires susvisés.</p><p align=\"left\">Les modalités pratiques liées à la prise de ces temps préparatoires sont par principe celles détaillées dans l'avenant du 24 mars 2026 et subsidiairement par l'article 2 du texte de base de la convention collective, éventuellement complétées, précisées ou modifiées par le présent avenant.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Temps préparatoires à la négociation « Classification »",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221637",
+                "num": "3",
+                "intOrdre": 2097148,
+                "id": "KALIARTI000055221637",
+                "content": "",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Dispositions finales",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221638",
+                "num": "3.1",
+                "intOrdre": 2621435,
+                "id": "KALIARTI000055221638",
+                "content": "<p align=\"left\">Le présent avenant est applicable à compter de sa signature et couvre en toute hypothèse les temps préparatoires effectivement passés depuis le terme de l'avenant du 24 mars 2026.</p><p align=\"left\">Il est conclu pour une durée déterminée et produira ainsi ses effets jusqu'au 31 décembre 2026, étant entendu que cet avenant a uniquement vocation à couvrir les besoins particuliers susvisés qui n'ont pas vocation à s'étendre après cette date.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Entrée en vigueur et durée",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221639",
+                "num": "3.2",
+                "intOrdre": 3145722,
+                "id": "KALIARTI000055221639",
+                "content": "<p align=\"left\">Le présent avenant fera l'objet d'un suivi par les partenaires sociaux réunis en CPPNI.</p><p align=\"left\">Il peut être révisé ou dénoncé conformément aux dispositions légales.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Suivi, révision et dénonciation",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221640",
+                "num": "3.3",
+                "intOrdre": 3670009,
+                "id": "KALIARTI000055221640",
+                "content": "<p align=\"left\"><br/>Le présent avenant fera l'objet d'un dépôt dans les conditions fixées par l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901675&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2231-6\">article L. 2231-6 du code du travail</a>.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Dépôt",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221642",
+                "num": "3.4",
+                "intOrdre": 4194296,
+                "id": "KALIARTI000055221642",
+                "content": "<p align=\"left\">Conformément aux <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000035608942&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-23-1\">articles L. 2261-23-1</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000033012309&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2232-10-1\">L. 2232-10-1 du code du travail</a>, il est expressément convenu que toutes les entreprises appliquant la convention collective nationale des prestataires de services du secteur tertiaire sont concernées par le présent avenant, quel que soit leur effectif.</p><p align=\"left\">Le présent avenant s'applique donc à l'ensemble des entreprises visées dans son champ d'application, quel que soit leur effectif.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Application de l'avenant aux entreprises de moins de 50 salariés",
+                "lstLienModification": []
+              }
+            }
+          ]
         }
       ]
     },

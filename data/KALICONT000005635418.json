@@ -16333,6 +16333,171 @@
               }
             }
           ]
+        },
+        {
+          "type": "section",
+          "data": {
+            "cid": "KALITEXT000055221517",
+            "title": "Avenant n° 71 du 28 juillet 2026 relatif à la période de reconversion",
+            "id": "KALITEXT000055221517",
+            "etat": "VIGUEUR_NON_ETEN",
+            "modifDate": "2026-07-29"
+          },
+          "children": [
+            {
+              "type": "section",
+              "data": {
+                "cid": "KALISCTA000055221520",
+                "intOrdre": 524287,
+                "title": "Préambule",
+                "id": "KALISCTA000055221520",
+                "etat": "VIGUEUR_NON_ETEN"
+              },
+              "children": [
+                {
+                  "type": "article",
+                  "data": {
+                    "cid": "KALIARTI000055221555",
+                    "intOrdre": 524287,
+                    "id": "KALIARTI000055221555",
+                    "content": "<p align=\"left\">Dans le cadre de l'accord national interprofessionnel du 25 juin 2025 en faveur des transitions et reconversions professionnelles, les partenaires sociaux ont conçu un dispositif au soutien des transitions et reconversions professionnelles des salariés dénommé « période de reconversion », avec l'objectif de répondre, de façon effective, aux besoins en compétences et en qualifications des entreprises et de sécuriser les parcours professionnels des salariés.</p><p align=\"left\">Les partenaires sociaux de la branche de la restauration collective constatent que le secteur est confronté à des tensions persistantes de recrutement sur plusieurs métiers essentiels à son fonctionnement, à la continuité et à la qualité du service rendu. Dans ce contexte, ils entendent se saisir pleinement de l'enjeu d'attractivité des emplois, de sécurisation des parcours professionnels et d'adaptation des compétences aux besoins des entreprises et des salariés.</p><p align=\"left\">Convaincus que la période de reconversion constitue un levier concret pour répondre aux difficultés de recrutement, les partenaires sociaux souhaitent en favoriser le recours afin de permettre l'accès à des métiers en tension, tout en accompagnant les évolutions professionnelles des salariés. Ils réaffirment ainsi leur volonté de promouvoir les mobilités professionnelles, de faciliter les transitions vers les emplois qui recrutent et de soutenir le développement des compétences au sein de la branche.</p><p align=\"left\">Par le présent accord, les partenaires sociaux entendent offrir un cadre collectif permettant de concilier les besoins en emploi des entreprises, les perspectives d'évolution des salariés et les enjeux de continuité et de qualité propres au secteur de la restauration collective.</p><p align=\"left\">Ce dispositif a été transposé dans le code du travail par la <a href=\"/affichTexte.do?cidTexte=JORFTEXT000052430940&categorieLien=cid\" title=\"LOI n°2025-989 du 24 octobre 2025\">loi n° 2025-989 du 24 octobre 2025</a> portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social, afin de permettre à tout salarié de bénéficier d'une mobilité interne ou externe à l'entreprise.</p><p align=\"left\">Ce dispositif d'accès à la formation remplace depuis le 1er janvier 2026 le dispositif de reconversion ou promotion par alternance dit « Pro-A » ainsi que le dispositif expérimental « TransCo ».</p>",
+                    "etat": "VIGUEUR_NON_ETEN",
+                    "lstLienModification": []
+                  }
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221521",
+                "num": "1er",
+                "intOrdre": 1048574,
+                "id": "KALIARTI000055221521",
+                "content": "<p align=\"left\">Le présent accord s'applique à l'ensemble des employeurs et des salariés compris dans le champ d'application de la convention collective nationale pour le personnel des entreprises de restauration de collectivités en date du 20 juin 1983, qui a été étendue le 2 février 1984 (Journal officiel du 17 février 1984) telle que modifiée par l'avenant n° 16 du 7 février 1996 étendu le 25 juin 1997 (Journal officiel du 5 juillet 1997 et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901781&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-3\">articles L. 2261-3</a>, <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901782&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-4\">L. 2261-4</a>, <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901783&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-5\">L. 2261-5</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901784&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-6\">L. 2261-6 du code du travail</a>).</p><p align=\"left\">Les partenaires sociaux représentatifs soulignant l'importance du dispositif de la période de reconversion dans l'ensemble de la branche, rappellent que le présent accord est applicable à l'ensemble des employeurs, sièges et établissements, quel que soit leur effectif, y compris les entreprises et établissements de moins de 50 salariés.</p><p align=\"left\">En application des <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000035608942&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-23-1\">articles L. 2261-23-1</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000033012309&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2232-10-1\">L. 2232-10-1 du code du travail</a>, les accords de branches prévoient des dispositions particulières pour les entreprises de moins de cinquante salariés. Ces dispositions seront prévues à l'article 6 du présent accord.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Champ d'application de l'accord",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221528",
+                "num": "2",
+                "intOrdre": 1572861,
+                "id": "KALIARTI000055221528",
+                "content": "<p align=\"left\">Le présent accord porte sur le dispositif de période de reconversion prévu par les <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006189893&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Section 1 : Objet\">articles L. 6324-1 et suivants du code du travail</a>.</p><p align=\"left\">Tout salarié souhaitant bénéficier d'une mobilité professionnelle interne ou externe à l'entreprise peut bénéficier d'une période de reconversion. Celle-ci est ouverte à tout salarié au sein de la branche de la restauration de collectivités, quels que soient sa situation professionnelle antérieure, son poste actuel, son âge et son niveau de qualification.</p><p align=\"left\">Dans le cadre des dispositions de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006904250&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6324-8\">article L. 6324-8 du code du travail</a>, les parties signataires ont décidé de définir, d'une part, des publics prioritaires et, d'autre part, des certifications prioritaires afin de permettre une mise en œuvre du dispositif adaptée à la situation et aux besoins des entreprises et salariés de la branche.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Objet",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221531",
+                "num": "3",
+                "intOrdre": 2097148,
+                "id": "KALIARTI000055221531",
+                "content": "<p align=\"left\">Conformément aux dispositions du code du travail, tout salarié souhaitant bénéficier d'une mobilité professionnelle interne ou externe à l'entreprise peut bénéficier d'une période de reconversion.</p><p align=\"left\">La période de reconversion est ainsi ouverte à tout salarié des entreprises de la branche selon les conditions prévues par le code du travail.</p><p align=\"left\">Afin de favoriser l'accès à la formation professionnelle et de sécuriser les parcours professionnels de certains publics qui peuvent présenter davantage de besoins, sont considérés comme prioritaires notamment :<br/>\n– les salariés bénéficiaires de l'obligation d'emploi visés à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903694&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L5212-13\">article L. 5212-13 du code du travail</a>, et notamment les salariés reconnus travailleurs handicapés ;<br/>\n– les salariés expérimentés, âgés de 55 ans et plus <font color=\"#808080\"><em>(1)</em></font> ;<br/>\n– les salariés remplaçant les salariés expérimentés ;<br/>\n– les salariés ayant récemment fait l'objet d'une mobilité professionnelle pour laquelle une formation visant une certification vient compléter les compétences requises et qui sont dans l'attente d'une session de formation visant la certification professionnelle correspondante ;<br/>\n– les salariés déclarés inaptes à leur poste.</p><p align=\"left\">La branche incite les entreprises à mettre en place un accompagnement du salarié tout au long de cette période. Ce suivi est assuré avant, pendant et à la fin de la formation.</p><p align=\"left\">Toute demande de formation dans le cadre de la période de reconversion devra faire l'objet d'une réponse écrite et motivée de la part de l'employeur dans un délai raisonnable.</p><p><font color=\"808080\"><em>(1) Notion issue de la <a href=\"/affichTexte.do?cidTexte=JORFTEXT000052430940&categorieLien=cid\" title=\"LOI n°2025-989 du 24 octobre 2025\">loi du 24 octobre 2025</a> relatif qui pourra être définie par la branche professionnelle.</em></font></p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Publics prioritaires",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221536",
+                "num": "4",
+                "intOrdre": 2621435,
+                "id": "KALIARTI000055221536",
+                "content": "<p align=\"left\">Conformément aux dispositions du code du travail, la période de reconversion a pour objet l'acquisition de l'une des certifications suivantes :<br/>\n– une certification enregistrée au répertoire national des certifications professionnelles (RNCP) ;<br/>\n– un ou plusieurs blocs de compétences d'une certification enregistrée au RNCP ;<br/>\n– un certificat de qualification (CQP) de branche ou interbranche ;<br/>\n– le socle de connaissances et de compétences (certificat « CléA », mentionné aux <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903983&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6121-2\">articles L. 6121-2</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006904228&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6323-6\">L. 6323-6 du code du travail</a>).</p><p align=\"left\">Les parties signataires conviennent de définir une liste de certifications prioritaires (sous réserve que celles-ci soient actives), compte tenu des besoins de compétences et de qualification dans la branche. Il s'agit des certifications suivantes notamment :<br/>\n– le titre à finalité professionnelle « Employé de service et de production en restauration » – RNCP 40407 ;<br/>\n– le titre à finalité professionnelle « Chef de cuisine en restauration collective » – RNCP 39636 ;<br/>\n– le titre à finalité professionnelle « Cuisinier » – RNCP 37867 ;<br/>\n– le titre à finalité professionnelle « Chef gérant en restauration collective » – RNCP 39629 ;<br/>\n– le titre à finalité professionnelle « Responsable opérationnel de point de restauration » – RNCP 40896 ;<br/>\n– le titre à finalité professionnelle « Commis de cuisine » – RNCP 37859 ;<br/>\n– le titre professionnel « Cuisinier en restauration collective » – RNCP 38871 ;<br/>\n– le titre professionnel « Cuisinier-gestionnaire en restauration collective » – RNCP 38623 ;<br/>\n– le titre professionnel « Commis de cuisine » – RNCP 38722 ;<br/>\n– le titre professionnel « Serveur en restauration » – RNCP 37860 ;<br/>\n– le titre professionnel « Employé polyvalent de restauration » – RNCP 38663 ;<br/>\n– le titre professionnel « Conducteur livreur sur véhicule utilitaire léger » – RNCP 41633 ;<br/>\n– le titre professionnel « Assistant ressources humaines » – RNCP 41366 ;<br/>\n– manager « Directeur d'unité opérationnelle » – RNCP 36461 ;<br/>\n– CQP « Plongeur en restauration collective » ;<br/>\n– CQP « Chef pâtissier en restauration collective » ;<br/>\n– CQP « Pâtissier en restauration collective » ;<br/>\n– CQP « Chef de production » ;<br/>\n– CQP « Chef de secteur » <font color=\"#808080\"><em>(1)</em></font>.</p><p align=\"left\">Cette priorisation permet aux certifications concernées de bénéficier d'une prise en charge par l'OPCO des coûts pédagogiques à hauteur de 16 euros de l'heure, ce taux horaire étant révisable autant que nécessaire par la CPNE de la branche.</p><p align=\"left\">Seuls sont pris en charge les frais pédagogiques par l'OPCO.</p><p align=\"left\">Pour les périodes de reconversion externes, les frais annexes peuvent être pris en charge dans le cadre d'un financement conventionnel et/ou volontaire.</p><p align=\"left\">Conformément au Cerfa relatif à la période de reconversion (n° 17613*01), qui mentionne l'objectif d'évolution en lien avec la certification obtenue <font color=\"#808080\"><em>(2)</em></font>, l'entreprise s'engage à tout mettre en œuvre pour assurer l'évolution du salarié vers le poste visé par la certification.</p><p align=\"left\">Conformément aux <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006904252&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6324-10\">articles L. 6324-10</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052435093&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6332-14-1\">L. 6332-14-1 du code du travail</a>, les frais pédagogiques de la période de reconversion sont pris en charge par l'opérateur de compétences. Un cofinancement par la mobilisation du compte personnel de formation du salarié peut être organisé, sous réserve de l'accord de ce dernier. À ce titre, pour une période de reconversion interne, le montant des droits mobilisés ne peut excéder la moitié des droits inscrits sur le compte personnel de formation du salarié. Pour une période de reconversion externe, le montant des droits mobilisés n'est pas limité.</p><p align=\"left\">La CPNE est également compétente pour mettre à jour la liste des publics et des certifications prioritaires.</p><p align=\"left\">Par exception, lorsque la date d'enregistrement d'une certification professionnelle RNCP figurant sur la liste établie par la CPNE arrive à échéance et qu'elle est remplacée par une nouvelle certification correspondant à une évolution de celle-ci, cette nouvelle certification est automatiquement réputée éligible au dispositif. Une délibération CPNE viendra intégrer cette certification le cas échéant.</p><p align=\"left\">La prise en charge des coûts pédagogiques pour les certifications non listées comme certifications prioritaires par le présent accord ou par la CPNE, sont maintenus à 9,15 € et notamment les formations CléA.</p><p align=\"left\">Conformément à l'article L. 6324-24 du code du travail, la durée des actions de formation est comprise entre 150 heures et 450 heures, réparties sur une période allant jusqu'à douze mois.</p><p align=\"left\">Pour les formations visées par l'accord et nécessitant une durée de formation supérieure, celle-ci pourra aller jusqu'à 2 100 heures sur une période maximale de trente-six mois.</p><p><font color=\"808080\"><em>(1) Voir délibération de la branche du 30 septembre 2025.</em></font><br/><p> <font color=\"808080\"><em>(2) Lequel fait référence à l'emploi visé à l'issue de la période de reconversion.</em></font></p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Certifications prioritaires",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221543",
+                "num": "5",
+                "intOrdre": 3145722,
+                "id": "KALIARTI000055221543",
+                "content": "<p align=\"left\"><br/>Conformément à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006904243&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6324-1\">article L. 6324-1 du code du travail</a>, les partenaires sociaux de la branche rappellent que les candidats à la période de reconversion peuvent être accompagnés dans le cadre du conseil en évolution professionnelle (CEP), y compris pendant le temps de travail.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Mobilisation du conseil en évolution professionnelle (CEP)",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221545",
+                "num": "6",
+                "intOrdre": 3670009,
+                "id": "KALIARTI000055221545",
+                "content": "<p align=\"left\">Conformément aux <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000035608942&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-23-1\">articles L. 2261-23-1</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000033012309&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2232-10-1\">L. 2232-10-1 du code du travail</a>, tout accord de branche ayant vocation à être étendu doit comporter des stipulations spécifiques pour les entreprises de moins de 50 salariés ou, à défaut, des justifications permettant d'expliquer l'absence de dispositions spécifiques à ces entreprises.</p><p align=\"left\">Concernant l'objet du présent accord, et en vertu de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006904251&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L6324-9\">article L. 6324-9 du code du travail</a>, dans les entreprises de moins de cinquante salariés, l'employeur peut fixer unilatéralement la période de reconversion externe. Lorsque l'entreprise dispose d'un comité social et économique, celui-ci est obligatoirement consulté.</p><p align=\"left\">À cet effet et en application de l'article précité, une décision unilatérale de l'employeur peut déterminer les modalités de la mise en œuvre de la période de reconversion externe.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Dispositions spécifiques aux entreprises de moins de 50 salariés",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221549",
+                "num": "7",
+                "intOrdre": 4194296,
+                "id": "KALIARTI000055221549",
+                "content": "<p align=\"left\"><br/>Le présent accord est conclu pour une durée indéterminée et prendra effet à partir du jour qui suit sa signature par les organisations représentatives de la branche.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Durée de l'accord",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221550",
+                "num": "8",
+                "intOrdre": 4718583,
+                "id": "KALIARTI000055221550",
+                "content": "<p align=\"left\">Le présent accord peut être révisé conformément aux dispositions des <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901785&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-7\">articles L. 2261-7</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901786&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-8\">L. 2261-8 du code du travail</a>. Toute demande de révision est accompagnée d'une proposition de nouvelle rédaction concernant le ou les articles soumis à révision, et notifiée par lettre recommandée avec accusé de réception à chacune des autres organisations syndicales représentatives de salariés ainsi qu'aux organisations professionnelles d'employeurs représentatives de la branche.</p><p align=\"left\">Le présent accord restera en vigueur jusqu'à la conclusion d'un avenant ou d'un nouvel accord.</p><p align=\"left\">La dénonciation du présent accord par une ou plusieurs des parties signataires peut intervenir à tout moment et devra être portée à la connaissance des autres parties signataires par lettre recommandée avec accusé de réception. La dénonciation devra être motivée. Elle respectera un préavis de trois mois pendant lequel le texte continuera de s'appliquer. À l'issue du délai de préavis, le texte continuera de produire ses effets pendant un an.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Révision et dénonciation",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221553",
+                "num": "9",
+                "intOrdre": 5242870,
+                "id": "KALIARTI000055221553",
+                "content": "<p align=\"left\">Les signataires du présent accord conviennent que la CPNE de la branche est compétente pour assurer le suivi de l'application du présent accord et établir un bilan de réalisation de celui-ci.</p><p align=\"left\">À cet effet, seront transmis aux organisations représentatives de la branche au moins une fois dans l'année, sur la base des informations transmises par l'OPCO, les indicateurs de suivi du dispositif suivants : le nombre de périodes de reconversion engagées/réalisées, les certifications visées ainsi que les financements mobilisés.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Suivi et revoyure",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221554",
+                "num": "10",
+                "intOrdre": 5767157,
+                "id": "KALIARTI000055221554",
+                "content": "<p align=\"left\">Le présent accord fera l'objet des formalités de dépôt et de publicité légales conformément aux dispositions légales et réglementaires en vigueur.</p><p align=\"left\">Les parties signataires conviennent de demander au ministère du travail l'extension du présent accord afin de le rendre applicable à l'ensemble des entreprises entrant dans le champ d'application de la convention collective nationale pour le personnel des entreprises de restauration de collectivités.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Dépôt, publicité de l'accord et extension",
+                "lstLienModification": []
+              }
+            }
+          ]
         }
       ]
     },

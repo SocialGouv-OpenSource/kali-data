@@ -11149,336 +11149,348 @@
               },
               "children": [
                 {
-                  "type": "article",
+                  "type": "section",
                   "data": {
-                    "cid": "KALIARTI000026484196",
-                    "intOrdre": 524287,
-                    "id": "KALIARTI000039164020",
-                    "content": "<p>Annexe I </p><p>Modalités de répartition de la contribution au financement du paritarisme dans la branche plasturgie </p><p>Le montant des contributions collectées annuellement est réparti de la façon suivante : </p><p>1. Modalités générales de répartition </p><p>Après déduction : <br/>– des frais de collecte de la contribution ; <br/>– des frais de fonctionnement et de gestion de l'association ; <br/>– du budget affecté aux travaux et études paritaires, </p><p>le solde des fonds collectés est réparti à part égale entre : <br/>– le collège fédération patronale ; <br/>– le collège organisations syndicales de salariés représentatives dans la branche. </p><p>Pour les exercices 2013 et 2014 : <br/>– les frais de collecte de la contribution, de fonctionnement et de gestion de l'association sont fixés à 290 000 € par exercice ; <br/>– le budget affecté aux travaux et études paritaires est fixé à 20 000 € par exercice. </p><p>Pour les exercices suivants, le conseil d'administration de l'association AGPP déterminera les budgets affectés aux frais de collecte de la contribution, de fonctionnement et de gestion de l'association ainsi que le budget affecté aux travaux et études paritaires. </p><p>2. Budget affecté aux travaux et études paritaires </p><p>L'utilisation du budget affecté aux travaux et études paritaires sera déterminée en paritaire plénière ou en CNPE, sur proposition du conseil d'administration de l'AGPP. </p><p>Il pourra notamment permettre de prendre en charge : <br/>– des frais d'études et de rapports de branche ; <br/>– des frais relatifs à la promotion de la branche, de ses différents métiers et son dialogue social aux niveaux national et territorial. </p><p>Dans tous les cas, le budget affecté aux travaux et études paritaires ne pourra représenter plus de 10 % du montant des contributions collectées annuellement. </p><p>3. Modalités de répartition de la dotation dévolue au collège fédération patronale </p><p>La dotation dévolue au collège fédération patronale est attribuée aux organisations patronales reconnues représentatives par l'arrêté fixant la liste des organisations représentatives pris en application des <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028689645&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2151-1 (V)\">articles L. 2151-1 et suivants du code du travail</a>. </p><p>La répartition de la dotation se fera entre organisations patronales représentatives au prorata du poids de chaque organisation tel que déterminé par l'arrêté mentionné au précédent alinéa. Elle sera calculée conformément aux dispositions précitées à partir de la date de publication de l'arrêté au Journal officiel. </p><p>La dotation dévolue au collège fédération patronale doit notamment permettre de financer : <br/>– le fonctionnement des instances paritaires de la branche : frais d'animation et de secrétariat du dialogue social de branche (salaires et frais généraux), remboursement des frais (déplacements, repas, hébergement) des représentants patronaux, consultations de spécialistes et de conseillers extérieurs auprès de représentants patronaux ; <br/>– des frais d'études et de rapports de branche, pour des parties ne concernant que le collège fédération patronale ; <br/>– les frais d'information, d'animation et de communication sur le dialogue social de branche au niveau patronal ; <br/>– des frais relatifs à la promotion de la branche et de ses différents métiers pour des actions décidées au niveau patronal. </p><p>4. Modalités de répartition de la dotation dévolue au collège organisations syndicales de salariés </p><p>A la date de signature du présent accord, le collège des organisations syndicales de salariés est composé de cinq organisations syndicales de salariés représentatives au niveau de la plasturgie : CFDT, CFE-CGC, CFTC, CGT, FO. </p><p>Selon les termes de la loi du 20 août 2008, l'audience des organisations syndicales sera mesurée tous les 4 ans et déterminera leur représentativité au niveau de la branche. Le nombre d'organisations syndicales membres de ce collège pourra donc être modifié à l'issue de la publication du premier arrêté. </p><p>Après déduction des remboursements de salaires des membres des délégations des organisations syndicales de salariés auprès des entreprises, la dotation est répartie à parts égales entre organisations syndicales de salariés représentatives dans la branche. </p><p>Les remboursements des salaires auprès des entreprises s'effectuent selon les modalités suivantes : <br/>– pour les salariés relevant de la convention collective de la plasturgie ; <br/>– sur la base du salaire mensuel de base chargé (charges salariales et patronales) ; <br/>– auprès des entreprises à jour de leur contribution pour le paritarisme ; <br/>– sur la base d'un appel des entreprises auprès de l'AGPP effectué trimestriellement, et au plus tard dans les 2 mois suivant la clôture de l'exercice concerné ; <br/>– dans la limite de 50 % de la dotation dévolue au collège des organisations syndicales de salariés. </p><p>La dotation revenant à chaque organisation syndicale doit notamment permettre de financer, dans la limite du solde qui lui est affecté : <br/>– le fonctionnement des instances paritaires de la branche ainsi que des journées statutaires : le remboursement des frais (déplacements, repas, hébergement) des membres des délégations des organisations syndicales de salariés représentatives ; <br/>– des frais d'études et de rapports de branche, pour des parties ne concernant que les organisations syndicales de salariés ; <br/>– les frais d'information, d'animation et de communication sur le dialogue social de branche au niveau des organisations syndicales de salariés ; <br/>– des frais relatifs à la promotion de la branche et de ses différents métiers pour des actions décidées au niveau des organisations syndicales de salariés.</p>",
-                    "etat": "VIGUEUR_NON_ETEN",
-                    "lstLienModification": [
-                      {
-                        "textCid": "KALITEXT000039117154",
-                        "textTitle": "Financement et fonctionnement du paritarisme - art. 2 (VNE)",
-                        "linkType": "MODIFIE",
-                        "linkOrientation": "cible",
-                        "articleNum": "2",
-                        "articleId": "KALIARTI000039117160",
-                        "natureText": "Avenant",
-                        "datePubliTexte": "2999-01-01",
-                        "dateSignaTexte": "2019-04-16",
-                        "dateDebutCible": "2019-06-07"
+                    "cid": "KALISCTA000055227426",
+                    "intOrdre": 262143,
+                    "title": "Annexe I",
+                    "id": "KALISCTA000055227426",
+                    "etat": "VIGUEUR_ETEN"
+                  },
+                  "children": [
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484196",
+                        "intOrdre": 1073741823,
+                        "id": "KALIARTI000039164020",
+                        "content": "<p></p><p align=\"center\">Annexe I</p><p align=\"center\">Modalités de répartition de la contribution au financement du paritarisme dans la branche plasturgie</p><p>Le montant des contributions collectées annuellement est réparti de la façon suivante :</p><p>1. Modalités générales de répartition</p><p>Après déduction :<br/>\n– des frais de collecte de la contribution ;<br/>\n– des frais de fonctionnement et de gestion de l'association ;<br/>\n– du budget affecté aux travaux et études paritaires,</p><p>le solde des fonds collectés est réparti à part égale entre :<br/>\n– le collège fédération patronale ;<br/>\n– le collège organisations syndicales de salariés représentatives dans la branche.</p><p>Pour les exercices 2013 et 2014 :<br/>\n– les frais de collecte de la contribution, de fonctionnement et de gestion de l'association sont fixés à 290 000 € par exercice ;<br/>\n– le budget affecté aux travaux et études paritaires est fixé à 20 000 € par exercice.</p><p>Pour les exercices suivants, le conseil d'administration de l'association AGPP déterminera les budgets affectés aux frais de collecte de la contribution, de fonctionnement et de gestion de l'association ainsi que le budget affecté aux travaux et études paritaires.</p><p>2. Budget affecté aux travaux et études paritaires</p><p>L'utilisation du budget affecté aux travaux et études paritaires sera déterminée en paritaire plénière ou en CNPE, sur proposition du conseil d'administration de l'AGPP.</p><p>Il pourra notamment permettre de prendre en charge :<br/>\n– des frais d'études et de rapports de branche ;<br/>\n– des frais relatifs à la promotion de la branche, de ses différents métiers et son dialogue social aux niveaux national et territorial.</p><p>Dans tous les cas, le budget affecté aux travaux et études paritaires ne pourra représenter plus de 10 % du montant des contributions collectées annuellement.</p><p>3. Modalités de répartition de la dotation dévolue au collège fédération patronale</p><p>La dotation dévolue au collège fédération patronale est attribuée aux organisations patronales reconnues représentatives par l'arrêté fixant la liste des organisations représentatives pris en application des <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028689645&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2151-1 (V)\">articles L. 2151-1 et suivants du code du travail</a>.</p><p>La répartition de la dotation se fera entre organisations patronales représentatives au prorata du poids de chaque organisation tel que déterminé par l'arrêté mentionné au précédent alinéa. Elle sera calculée conformément aux dispositions précitées à partir de la date de publication de l'arrêté au Journal officiel.</p><p>La dotation dévolue au collège fédération patronale doit notamment permettre de financer :<br/>\n– le fonctionnement des instances paritaires de la branche : frais d'animation et de secrétariat du dialogue social de branche (salaires et frais généraux), remboursement des frais (déplacements, repas, hébergement) des représentants patronaux, consultations de spécialistes et de conseillers extérieurs auprès de représentants patronaux ;<br/>\n– des frais d'études et de rapports de branche, pour des parties ne concernant que le collège fédération patronale ;<br/>\n– les frais d'information, d'animation et de communication sur le dialogue social de branche au niveau patronal ;<br/>\n– des frais relatifs à la promotion de la branche et de ses différents métiers pour des actions décidées au niveau patronal.</p><p>4. Modalités de répartition de la dotation dévolue au collège organisations syndicales de salariés</p><p>A la date de signature du présent accord, le collège des organisations syndicales de salariés est composé de cinq organisations syndicales de salariés représentatives au niveau de la plasturgie : CFDT, CFE-CGC, CFTC, CGT, FO.</p><p>Selon les termes de la loi du 20 août 2008, l'audience des organisations syndicales sera mesurée tous les 4 ans et déterminera leur représentativité au niveau de la branche. Le nombre d'organisations syndicales membres de ce collège pourra donc être modifié à l'issue de la publication du premier arrêté.</p><p>Après déduction des remboursements de salaires des membres des délégations des organisations syndicales de salariés auprès des entreprises, la dotation est répartie à parts égales entre organisations syndicales de salariés représentatives dans la branche.</p><p>Les remboursements des salaires auprès des entreprises s'effectuent selon les modalités suivantes :<br/>\n– pour les salariés relevant de la convention collective de la plasturgie ;<br/>\n– sur la base du salaire mensuel de base chargé (charges salariales et patronales) ;<br/>\n– auprès des entreprises à jour de leur contribution pour le paritarisme ;<br/>\n– sur la base d'un appel des entreprises auprès de l'AGPP effectué trimestriellement, et au plus tard dans les 2 mois suivant la clôture de l'exercice concerné ;<br/>\n– dans la limite de 50 % de la dotation dévolue au collège des organisations syndicales de salariés.</p><p>La dotation revenant à chaque organisation syndicale doit notamment permettre de financer, dans la limite du solde qui lui est affecté :<br/>\n– le fonctionnement des instances paritaires de la branche ainsi que des journées statutaires : le remboursement des frais (déplacements, repas, hébergement) des membres des délégations des organisations syndicales de salariés représentatives ;<br/>\n– des frais d'études et de rapports de branche, pour des parties ne concernant que les organisations syndicales de salariés ;<br/>\n– les frais d'information, d'animation et de communication sur le dialogue social de branche au niveau des organisations syndicales de salariés ;<br/>\n– des frais relatifs à la promotion de la branche et de ses différents métiers pour des actions décidées au niveau des organisations syndicales de salariés.</p><p></p>",
+                        "etat": "VIGUEUR_NON_ETEN",
+                        "lstLienModification": [
+                          {
+                            "textCid": "KALITEXT000039117154",
+                            "textTitle": "Financement et fonctionnement du paritarisme - art. 2 (VNE)",
+                            "linkType": "MODIFIE",
+                            "linkOrientation": "cible",
+                            "articleNum": "2",
+                            "articleId": "KALIARTI000039117160",
+                            "natureText": "Avenant",
+                            "datePubliTexte": "2999-01-01",
+                            "dateSignaTexte": "2019-04-16",
+                            "dateDebutCible": "2019-06-07"
+                          }
+                        ]
                       }
-                    ]
-                  }
+                    }
+                  ]
                 },
                 {
-                  "type": "article",
+                  "type": "section",
                   "data": {
-                    "cid": "KALIARTI000026484197",
-                    "intOrdre": 1048574,
-                    "id": "KALIARTI000026484197",
-                    "content": "<p><br/>Annexe II</p><p><br/>Statuts de l'association de gestion du paritarisme dans la plasturgie (AGPP)</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
+                    "cid": "KALISCTA000055227455",
+                    "intOrdre": 655358,
+                    "title": "Annexe II  Statuts de l'association de gestion du paritarisme dans la plasturgie (AGPP)",
+                    "id": "KALISCTA000055227455",
+                    "etat": "VIGUEUR_ETEN"
+                  },
+                  "children": [
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484198",
+                        "num": "1er",
+                        "intOrdre": 195225786,
+                        "id": "KALIARTI000026484198",
+                        "content": "<p align=\"left\">En application de l'accord sur le financement et le fonctionnement du paritarisme dans la plasturgie du 20 juin 2012, il est créé une association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901 ainsi que par les présents statuts.</p><p align=\"left\">Cette association est dénommée « association de gestion du paritarisme dans la plasturgie (AGPP) ».</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Constitution et dénomination",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
                       }
-                    ]
-                  }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484199",
+                        "num": "2",
+                        "intOrdre": 390451572,
+                        "id": "KALIARTI000026484199",
+                        "content": "<p align=\"left\">L'AGPP est constituée pour une durée indéterminée.</p><p align=\"left\">Son existence est conditionnée à celle de financement du paritarisme dans la branche plasturgie. Elle pourra être dissoute dans les conditions fixées à l'article 10.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Durée",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484200",
+                        "num": "3",
+                        "intOrdre": 585677358,
+                        "id": "KALIARTI000026484200",
+                        "content": "<p align=\"left\">Le siège de l'association est fixé au 65, rue de Prony, 75017 Paris.</p><p align=\"left\">Il pourra être transféré en tout autre lieu par simple décision du conseil d'administration.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Siège",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484201",
+                        "num": "4",
+                        "intOrdre": 780903144,
+                        "id": "KALIARTI000026484201",
+                        "content": "<p align=\"left\">L'association a pour objet de gérer la contribution au financement du paritarisme dans la branche plasturgie, notamment :</p><p align=\"left\">– définir les modalités de collecte des contributions ;<br/>\n– veiller à la bonne répartition des contributions collectées ;<br/>\n– s'assurer de la bonne utilisation des fonds ;<br/>\n– et, plus généralement, d'assurer le suivi des actions menées paritairement dans la branche.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Objet",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484202",
+                        "num": "5",
+                        "intOrdre": 976128930,
+                        "id": "KALIARTI000026484202",
+                        "content": "<p align=\"left\">A la création, les membres de l'association sont :</p><p align=\"left\">– la fédération de la plasturgie ;<br/>\n– les organisations syndicales de salariés représentatives au niveau de la branche à savoir, au jour de la signature du présent accord : CFDT, CFE-CGC, CFTC, CGT, FO.</p><p align=\"left\">Par la suite, la qualité de membre de l'AGPP est obtenue par voie d'adhésion subordonnée aux conditions cumulatives suivantes :</p><p align=\"left\">– avoir la qualité de fédération patronale ou d'organisation syndicale de salariés nationale représentative au niveau de la branche plasturgie telle que définie par le champ d'application de la convention collective ;<br/>\n– avoir présenté une demande d'adhésion à l'AGPP ;<br/>\n– régler ses cotisations ;<br/>\n– accepter l'intégralité des dispositions statutaires ;<br/>\n– respecter les termes de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p><p align=\"left\">La demande d'adhésion doit être adressée par lettre recommandée avec avis de réception au président de l'AGPP.</p><p align=\"left\">La perte de l'une ou de plusieurs de ces conditions ci-dessus entraînera la radiation immédiate de la fédération patronale ou de l'organisation syndicale de salariés concernée, prononcée en conseil d'administration.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Membres",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484203",
+                        "num": "6",
+                        "intOrdre": 1171354716,
+                        "id": "KALIARTI000026484203",
+                        "content": "<p align=\"center\">6.1. Ressources</p><p align=\"left\">Les ressources de l'association se composent :</p><p align=\"left\">– de la contribution pour le paritarisme conventionnelle et obligatoire telle que créée par l'accord du 20 juin 2012 ;<br/>\n– des cotisations des membres, qui sont fixées annuellement par le conseil d'administration ;<br/>\n– des subventions qui pourraient être accordées à l'AGPP dans le cadre de ses missions ;<br/>\n– et, de façon générale, de toute ressource prévue par les textes législatifs et réglementaires en vigueur.</p><p align=\"center\">6.2. Collecte</p><p align=\"left\">La contribution pour le paritarisme sera collectée par l'AGPP, l'association pouvant déléguer la collecte à un autre organisme dans le cadre d'une convention formalisée précisant les modalités de collecte et de recouvrement.</p><p align=\"center\">6.3. Dépenses</p><p align=\"left\">Les ressources de l'AGPP sont mobilisées pour financer les dépenses et actions conformément à l'article 5 de l'accord du 20 juin 2012, notamment :</p><p align=\"left\">– le fonctionnement des instances paritaires de la branche (frais de déplacement et d'hébergement, frais de fonctionnement, frais de secrétariat, etc.), sauf celles déjà financées par d'autres sources ;<br/>\n– le temps de préparation et de participation aux instances paritaires de branche mentionnées à l'article 6 ainsi que les journées statutaires ;<br/>\n– les frais d'études et de rapports de branche ;<br/>\n– les frais d'information, d'animation et de communication sur le dialogue social de branche ;<br/>\n– les frais de gestion et de collecte de la contribution ;<br/>\n– les frais de fonctionnement de l'association de gestion du paritarisme dans la plasturgie (AGPP) ;<br/>\n– et tout ce qui pourrait être utile à la promotion de la branche, de ses différents métiers et de son dialogue social aux niveaux national et territorial.</p><p align=\"center\">6.4. Modalités de répartition</p><p align=\"left\">Les modalités de répartition sont définies en annexe I de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Gestion des ressources de l'AGPP",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484204",
+                        "num": "7",
+                        "intOrdre": 1366580502,
+                        "id": "KALIARTI000026484204",
+                        "content": "<p align=\"center\">7.1. Composition</p><p align=\"left\"><br/>\nL'assemblée générale est composée des membres de l'association à jour de leurs cotisations.<br/><p> <br/>\nLe collège salariés est composé d'un représentant par organisation syndicale de salariés représentatives dans la branche.<br/><p> <br/>\nLe collège patronal est composé d'un nombre de représentants égal au total des représentants du collège salariés.<br/><p> <br/>\nEn cas de pluralité de membres au sein du collège patronal, les représentants sont répartis entre les membres en fonction du poids de la masse salariale représentée par les adhérents de chaque membre.<br/><p> <br/>\nLes représentants des membres sont désignés pour un mandat d'une durée de 2 ans renouvelable.<br/><p> <br/>\nLes fonctions de membre de l'assemblée générale sont gratuites.<br/><p> <br/>\nL'association prend en charge sur ses frais de fonctionnement les remboursements de salaires et de frais selon les mêmes bases que l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p><p align=\"center\"><br/>\n7.2. Réunions et délibérations</p><p align=\"left\"><br/>\nL'assemblée générale se réunit au moins une fois par an sur convocation du président.<br/><p> <br/>\nLes convocations sont adressées au moins 15 jours avant la réunion et comportent le lieu, la date et l'ordre du jour.<br/><p> <br/>\nL'ordre du jour est fixé par le conseil d'administration.<br/><p> <br/>\nL'assemblée ne peut délibérer valablement que si la moitié au moins des représentants de chaque collège est présente ou représentée. Si ce quorum n'est pas atteint, une nouvelle convocation est adressée selon les mêmes modalités et l'assemblée pourra délibérer sans aucune condition de quorum.<br/><p> <br/>\nLes voix en assemblée générale sont réparties de la façon suivante :<br/><p> <br/>\n– chaque organisation syndicale de salariés dispose d'une voix ;<br/>\n– le collège patronal dispose d'un nombre de voix égal au total du collège salariés.<br/><p> <br/>\nEn cas de pluralité de membres au sein du collège patronal, les voix sont réparties entre chaque organisation patronale proportionnellement au poids de la masse salariale représentée par les adhérents de chacune de ces organisations.<br/><p> <br/>\nEn cas d'empêchement, chaque représentant peut se faire représenter par un autre représentant du même collège. Un représentant ne peut détenir plus de deux procurations.<br/><p> <br/>\nEn assemblée générale ordinaire, les délibérations sont prises à la majorité simple des suffrages exprimés.<br/><p> <br/>\nL'assemblée générale revêt un caractère extraordinaire lorsqu'elle se prononce sur toute modification des statuts ou sur la dissolution de l'association. La majorité requise pour une assemblée extraordinaire est la majorité des deux tiers des suffrages exprimés.<br/><p> <br/>\nLe secrétariat de l'association est assuré par la fédération de la plasturgie, qui rédige les comptes-rendus de réunion.</p><p align=\"center\"><br/>\n7.3. Attributions</p><p align=\"left\"><br/>\nL'assemblée générale approuve :<br/><p> <br/>\n– le rapport moral du président ;<br/>\n– le rapport financier du trésorier et les comptes de l'exercice ;<br/>\n– le rapport de certification des comptes annuels du commissaire aux comptes.<br/><p> <br/>\nElle désigne un commissaire aux comptes titulaire et un suppléant pour une durée de 6 ans.</p><p></p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Assemblée Générale",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484205",
+                        "num": "8",
+                        "intOrdre": 1561806288,
+                        "id": "KALIARTI000026484205",
+                        "content": "<p align=\"center\">8.1. Composition</p><p align=\"left\"><br/>\nL'association est administrée par un conseil d'administration paritaire composé :<br/><p> <br/>\n– d'un représentant par organisation syndicale de salariés reconnue représentative dans la branche ;<br/>\n– et d'autant de représentants patronaux désignés par la fédération de la plasturgie.<br/><p> <br/>\nLe mandat d'administrateur est d'une durée de 2 ans renouvelable.<br/><p> <br/>\nLes fonctions d'administrateur sont gratuites.<br/><p> <br/>\nL'association prend en charge sur ses frais de fonctionnement les remboursements de salaires et de frais selon les mêmes bases que l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.<br/><p> <br/>\nLa qualité d'administrateur se perd par démission, perte de la qualité de membre ou révocation de l'organisation représentée ou révocation prononcée par le conseil d'administration.<br/><p> <br/>\nL'administrateur sortant est, pour la durée du mandat restant à courir, remplacé dans les meilleurs délais par l'organisation qui l'avait désigné.</p><p align=\"center\"><br/>\n8.2. Réunions et délibérations</p><p align=\"left\"><br/>\nLe conseil d'administration se réunit au moins deux fois par an sur convocation du président ou sur demande d'au moins un quart de ses membres.<br/><p> <br/>\nLes convocations sont adressées au moins 15 jours avant la réunion et comportent le lieu, la date et l'ordre du jour.<br/><p> <br/>\nChaque représentant dispose d'une voix.<br/><p> <br/>\nEn cas d'empêchement, chaque représentant peut se faire représenter par un autre représentant du même collège. Un représentant ne peut détenir plus de deux procurations.<br/><p> <br/>\nLe conseil d'administration ne peut valablement délibérer que si la moitié des représentants est présent ou représenté.<br/><p> <br/>\nLes décisions sont prises à la majorité simple des voix exprimées par les représentants présents ou représentés.<br/><p> <br/>\nLes délibérations du conseil d'administration sont constatées dans des comptes rendus conservés au siège de l'association et signés par un représentant de chaque collège ayant assisté à la réunion.</p><p align=\"center\"><br/>\n8.3. Attributions</p><p align=\"left\"><br/>\nLe conseil d'administration dispose des pouvoirs les plus étendus pour administrer et gérer l'association en toutes circonstances.<br/><p> <br/>\nA cet effet, il :<br/><p> <br/>\n– définit les modalités d'appel de la contribution pour le paritarisme ;<br/>\n– fixe la cotisation des membres ;<br/>\n– se prononce sur l'adhésion ou la perte de la qualité de membre ;<br/>\n– suit et contrôle la collecte de la contribution ;<br/>\n– détermine et suit la répartition des dotations budgétaires ;<br/>\n– prend connaissance du bilan annuel de l'utilisation des dotations budgétaires par chacun des bénéficiaires ;<br/>\n– définit le plan annuel des travaux et études paritaires financés par dotation budgétaire ;<br/>\n– arrête les comptes annuels ;<br/>\n– établit les ordres du jour des assemblées ;<br/>\n– peut établir un règlement intérieur.<br/><p> <br/>\nL'énumération ci-dessus n'est pas limitative et le conseil d'administration peut prendre toute décision relative à des actes d'administration et de dispositions qui ne sont pas réservés à l'assemblée générale.</p><p align=\"center\"><br/>\n8.4. Bureau</p><p align=\"left\"><br/>\nLe conseil d'administration élit pour 2 ans parmi le ou les candidats proposés par le collège concerné un président et un trésorier.<br/><p> <br/>\nLe président doit être choisi alternativement dans le collège patronal ou le collège salariés et le trésorier doit être issu du collège auquel n'appartient pas le président.<br/><p> <br/>\nPour la première mandature, la présidence est assurée par le collège patronal.<br/><p> <br/>\nLe président conduit les débats du conseil d'administration et de l'assemblée générale.<br/><p> <br/>\nIl assure le fonctionnement de l'association conformément aux statuts et fait ouvrir au nom de l'association tout compte bancaire.<br/><p> <br/>\nIl représente l'association dans tous les actes de la vie civile, et a notamment qualité pour agir et représenter l'association en justice tant en demande qu'en défense.<br/><p> <br/>\nLe trésorier est chargé du contrôle de la régularité des opérations financières de l'association. Il établit et présente devant le conseil d'administration et l'assemble générale les comptes de l'exercice.<br/><p> <br/>\nSont également élus par le conseil d'administration :<br/><p> <br/>\n– un vice-président, pouvant remplacer le président en cas d'indisponibilité. Le vice-président est issu du même collège que le président ;<br/>\n– un trésorier adjoint pouvant remplacer le trésorier en cas d'indisponibilité. Le trésorier adjoint est issu du même collège que le trésorier.<br/><p> <br/>\nLa comptabilité est tenue conformément aux principes comptables par la Fédération de la plasturgie.</p><p></p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Conseil d'administration",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484206",
+                        "num": "9",
+                        "intOrdre": 1757032074,
+                        "id": "KALIARTI000026484206",
+                        "content": "<p align=\"left\"><br/>Les présents statuts peuvent être modifiés sur proposition du conseil d'administration et soumis à l'approbation de l'assemble générale extraordinaire. La majorité requise est la majorité des deux tiers des suffrages exprimés.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Modification des statuts",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484207",
+                        "num": "10",
+                        "intOrdre": 1952257860,
+                        "id": "KALIARTI000026484207",
+                        "content": "<p align=\"left\"><br/>En cas de dénonciation de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme, une assemblée générale extraordinaire sera convoquée aux fins de statuer sur la dissolution de l'association. L'actif, s'il y a lieu, sera dévolu à une association ayant un objet identique ou similaire.</p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "surtitre": "Dissolution",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
+                      }
+                    }
+                  ]
                 },
                 {
-                  "type": "article",
+                  "type": "section",
                   "data": {
-                    "cid": "KALIARTI000026484198",
-                    "num": "1er",
-                    "intOrdre": 1572861,
-                    "id": "KALIARTI000026484198",
-                    "content": "<p align=\"left\">En application de l'accord sur le financement et le fonctionnement du paritarisme dans la plasturgie du 20 juin 2012, il est créé une association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901 ainsi que par les présents statuts.</p><p align=\"left\">Cette association est dénommée « association de gestion du paritarisme dans la plasturgie (AGPP) ».</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Constitution et dénomination",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
+                    "cid": "KALISCTA000055227530",
+                    "intOrdre": 3735544,
+                    "title": "Annexe III  Modalité de décompte des frais dans le cadre de la clause de sauvegarde prévue à l'article 10",
+                    "id": "KALISCTA000055227530",
+                    "etat": "VIGUEUR_ETEN"
+                  },
+                  "children": [
+                    {
+                      "type": "article",
+                      "data": {
+                        "cid": "KALIARTI000026484208",
+                        "intOrdre": 1073741823,
+                        "id": "KALIARTI000026484208",
+                        "content": "<p align=\"center\">Annexe III<br/>\nModalité de décompte des frais dans le cadre de la clause de sauvegarde prévue à l'article 10<br/><p> <br/>\nModalités d'indemnisation des frais de voyage, de séjour et temps de prise en charge</p><p>a) Frais de voyage</p><p>Le voyage aller et retour sera remboursé sur la base du tarif SNCF en seconde classe selon justificatif.</p><p>Si le voyage doit s'effectuer de nuit, le remboursement tiendra compte :<br/>\n– soit de wagons-lits de 2e classe ;<br/>\n– soit de couchettes 2e classe.</p><p>Les suppléments ainsi que les réservations existant pour certains trains seront pris en charge sur justificatif. Lorsque le représentant syndical utilise, pour convenances personnelles, un autre moyen de transport celui-ci sera remboursé sur la base du tarif SNCF 2e classe de ville à ville pour le trajet le plus direct. Dans le cas où le représentant syndical effectuerait un trajet différent pour des facilités de transport, le remboursement sera effectué sur les mêmes bases.</p><p>Pour Paris et la région parisienne (rayon de 100 km autour de Paris), les frais de transport SNCF de ville à ville seront remboursés 1 ou 2 fois selon que le salarié a 1 ou 2 journées de participation.</p><p>Si l'accès à la gare de départ entraîne des frais (bus, car, etc.), ceux-ci seront remboursés dans la limite de 1,5 fois le minimum garanti (MIG). Il en sera de même pour le voyage de retour.</p><p>b) Frais de séjour</p><p>1 repas (midi ou soir) = MIG (minimum garanti) × 8</p><p>1 nuit + petit déjeuner = MIG × 16</p><p>Ces remboursements seront appréciés aux frais réels et sur justificatif dans la limite du tableau ci-après.</p><center><table border=\"1\"><tbody><tr><th colspan=\"4\" align=\"center\">Paritaire plénière</th></tr><tr><td></td><td></td><td align=\"center\">Demi-journée</td><td align=\"center\">Journée</td></tr><tr><td align=\"center\">Lieu de résidence</td><td align=\"center\">Paris et région parisienne<br/>\n\t\t\tRayon de 100 km</td><td align=\"center\">8 (*)</td><td align=\"center\">Sans préparatoire : 8<br/>\n\t\t\tAvec préparatoire : 16</td></tr><tr><td></td><td align=\"center\">Province</td><td align=\"center\">30</td><td align=\"center\">Sans préparatoire : 30<br/>\n\t\t\tAvec préparatoire : 46</td></tr><tr><td colspan=\"4\" align=\"center\">Paritaire technique</td></tr><tr><td align=\"center\">Lieu de résidence</td><td align=\"center\">Paris et région parisienne<br/>\n\t\t\tRayon de 100 km</td><td align=\"center\">8</td><td align=\"center\">8</td></tr><tr><td></td><td align=\"center\">Province</td><td align=\"center\">16</td><td align=\"center\">30</td></tr><tr><td colspan=\"4\" align=\"center\">(*) MIG : minimum garanti.</td></tr></tbody></table></center><p></p>",
+                        "etat": "VIGUEUR_ETEN",
+                        "lstLienModification": [
+                          {
+                            "textCid": "JORFTEXT000026812000",
+                            "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
+                            "linkType": "ETEND",
+                            "linkOrientation": "cible",
+                            "articleNum": "17",
+                            "articleId": "JORFARTI000026812066",
+                            "natureText": "ARRETE",
+                            "datePubliTexte": "2012-12-23",
+                            "dateSignaTexte": "2012-12-19",
+                            "dateDebutCible": "2999-01-01"
+                          }
+                        ]
                       }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484199",
-                    "num": "2",
-                    "intOrdre": 2097148,
-                    "id": "KALIARTI000026484199",
-                    "content": "<p align=\"left\">L'AGPP est constituée pour une durée indéterminée.</p><p align=\"left\">Son existence est conditionnée à celle de financement du paritarisme dans la branche plasturgie. Elle pourra être dissoute dans les conditions fixées à l'article 10.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Durée",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484200",
-                    "num": "3",
-                    "intOrdre": 2621435,
-                    "id": "KALIARTI000026484200",
-                    "content": "<p align=\"left\">Le siège de l'association est fixé au 65, rue de Prony, 75017 Paris.</p><p align=\"left\">Il pourra être transféré en tout autre lieu par simple décision du conseil d'administration.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Siège",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484201",
-                    "num": "4",
-                    "intOrdre": 3145722,
-                    "id": "KALIARTI000026484201",
-                    "content": "<p align=\"left\">L'association a pour objet de gérer la contribution au financement du paritarisme dans la branche plasturgie, notamment :</p><p align=\"left\">– définir les modalités de collecte des contributions ;<br/>\n– veiller à la bonne répartition des contributions collectées ;<br/>\n– s'assurer de la bonne utilisation des fonds ;<br/>\n– et, plus généralement, d'assurer le suivi des actions menées paritairement dans la branche.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Objet",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484202",
-                    "num": "5",
-                    "intOrdre": 3670009,
-                    "id": "KALIARTI000026484202",
-                    "content": "<p align=\"left\">A la création, les membres de l'association sont :</p><p align=\"left\">– la fédération de la plasturgie ;<br/>\n– les organisations syndicales de salariés représentatives au niveau de la branche à savoir, au jour de la signature du présent accord : CFDT, CFE-CGC, CFTC, CGT, FO.</p><p align=\"left\">Par la suite, la qualité de membre de l'AGPP est obtenue par voie d'adhésion subordonnée aux conditions cumulatives suivantes :</p><p align=\"left\">– avoir la qualité de fédération patronale ou d'organisation syndicale de salariés nationale représentative au niveau de la branche plasturgie telle que définie par le champ d'application de la convention collective ;<br/>\n– avoir présenté une demande d'adhésion à l'AGPP ;<br/>\n– régler ses cotisations ;<br/>\n– accepter l'intégralité des dispositions statutaires ;<br/>\n– respecter les termes de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p><p align=\"left\">La demande d'adhésion doit être adressée par lettre recommandée avec avis de réception au président de l'AGPP.</p><p align=\"left\">La perte de l'une ou de plusieurs de ces conditions ci-dessus entraînera la radiation immédiate de la fédération patronale ou de l'organisation syndicale de salariés concernée, prononcée en conseil d'administration.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Membres",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484203",
-                    "num": "6",
-                    "intOrdre": 4194296,
-                    "id": "KALIARTI000026484203",
-                    "content": "<p align=\"center\">6.1. Ressources</p><p align=\"left\">Les ressources de l'association se composent :</p><p align=\"left\">– de la contribution pour le paritarisme conventionnelle et obligatoire telle que créée par l'accord du 20 juin 2012 ;<br/>\n– des cotisations des membres, qui sont fixées annuellement par le conseil d'administration ;<br/>\n– des subventions qui pourraient être accordées à l'AGPP dans le cadre de ses missions ;<br/>\n– et, de façon générale, de toute ressource prévue par les textes législatifs et réglementaires en vigueur.</p><p align=\"center\">6.2. Collecte</p><p align=\"left\">La contribution pour le paritarisme sera collectée par l'AGPP, l'association pouvant déléguer la collecte à un autre organisme dans le cadre d'une convention formalisée précisant les modalités de collecte et de recouvrement.</p><p align=\"center\">6.3. Dépenses</p><p align=\"left\">Les ressources de l'AGPP sont mobilisées pour financer les dépenses et actions conformément à l'article 5 de l'accord du 20 juin 2012, notamment :</p><p align=\"left\">– le fonctionnement des instances paritaires de la branche (frais de déplacement et d'hébergement, frais de fonctionnement, frais de secrétariat, etc.), sauf celles déjà financées par d'autres sources ;<br/>\n– le temps de préparation et de participation aux instances paritaires de branche mentionnées à l'article 6 ainsi que les journées statutaires ;<br/>\n– les frais d'études et de rapports de branche ;<br/>\n– les frais d'information, d'animation et de communication sur le dialogue social de branche ;<br/>\n– les frais de gestion et de collecte de la contribution ;<br/>\n– les frais de fonctionnement de l'association de gestion du paritarisme dans la plasturgie (AGPP) ;<br/>\n– et tout ce qui pourrait être utile à la promotion de la branche, de ses différents métiers et de son dialogue social aux niveaux national et territorial.</p><p align=\"center\">6.4. Modalités de répartition</p><p align=\"left\">Les modalités de répartition sont définies en annexe I de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Gestion des ressources de l'AGPP",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484204",
-                    "num": "7",
-                    "intOrdre": 4718583,
-                    "id": "KALIARTI000026484204",
-                    "content": "<p align=\"center\">7.1. Composition</p><p align=\"left\"><br/>\nL'assemblée générale est composée des membres de l'association à jour de leurs cotisations.<br/><p> <br/>\nLe collège salariés est composé d'un représentant par organisation syndicale de salariés représentatives dans la branche.<br/><p> <br/>\nLe collège patronal est composé d'un nombre de représentants égal au total des représentants du collège salariés.<br/><p> <br/>\nEn cas de pluralité de membres au sein du collège patronal, les représentants sont répartis entre les membres en fonction du poids de la masse salariale représentée par les adhérents de chaque membre.<br/><p> <br/>\nLes représentants des membres sont désignés pour un mandat d'une durée de 2 ans renouvelable.<br/><p> <br/>\nLes fonctions de membre de l'assemblée générale sont gratuites.<br/><p> <br/>\nL'association prend en charge sur ses frais de fonctionnement les remboursements de salaires et de frais selon les mêmes bases que l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.</p><p align=\"center\"><br/>\n7.2. Réunions et délibérations</p><p align=\"left\"><br/>\nL'assemblée générale se réunit au moins une fois par an sur convocation du président.<br/><p> <br/>\nLes convocations sont adressées au moins 15 jours avant la réunion et comportent le lieu, la date et l'ordre du jour.<br/><p> <br/>\nL'ordre du jour est fixé par le conseil d'administration.<br/><p> <br/>\nL'assemblée ne peut délibérer valablement que si la moitié au moins des représentants de chaque collège est présente ou représentée. Si ce quorum n'est pas atteint, une nouvelle convocation est adressée selon les mêmes modalités et l'assemblée pourra délibérer sans aucune condition de quorum.<br/><p> <br/>\nLes voix en assemblée générale sont réparties de la façon suivante :<br/><p> <br/>\n– chaque organisation syndicale de salariés dispose d'une voix ;<br/>\n– le collège patronal dispose d'un nombre de voix égal au total du collège salariés.<br/><p> <br/>\nEn cas de pluralité de membres au sein du collège patronal, les voix sont réparties entre chaque organisation patronale proportionnellement au poids de la masse salariale représentée par les adhérents de chacune de ces organisations.<br/><p> <br/>\nEn cas d'empêchement, chaque représentant peut se faire représenter par un autre représentant du même collège. Un représentant ne peut détenir plus de deux procurations.<br/><p> <br/>\nEn assemblée générale ordinaire, les délibérations sont prises à la majorité simple des suffrages exprimés.<br/><p> <br/>\nL'assemblée générale revêt un caractère extraordinaire lorsqu'elle se prononce sur toute modification des statuts ou sur la dissolution de l'association. La majorité requise pour une assemblée extraordinaire est la majorité des deux tiers des suffrages exprimés.<br/><p> <br/>\nLe secrétariat de l'association est assuré par la fédération de la plasturgie, qui rédige les comptes-rendus de réunion.</p><p align=\"center\"><br/>\n7.3. Attributions</p><p align=\"left\"><br/>\nL'assemblée générale approuve :<br/><p> <br/>\n– le rapport moral du président ;<br/>\n– le rapport financier du trésorier et les comptes de l'exercice ;<br/>\n– le rapport de certification des comptes annuels du commissaire aux comptes.<br/><p> <br/>\nElle désigne un commissaire aux comptes titulaire et un suppléant pour une durée de 6 ans.</p><p></p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Assemblée Générale",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484205",
-                    "num": "8",
-                    "intOrdre": 5242870,
-                    "id": "KALIARTI000026484205",
-                    "content": "<p align=\"center\">8.1. Composition</p><p align=\"left\"><br/>\nL'association est administrée par un conseil d'administration paritaire composé :<br/><p> <br/>\n– d'un représentant par organisation syndicale de salariés reconnue représentative dans la branche ;<br/>\n– et d'autant de représentants patronaux désignés par la fédération de la plasturgie.<br/><p> <br/>\nLe mandat d'administrateur est d'une durée de 2 ans renouvelable.<br/><p> <br/>\nLes fonctions d'administrateur sont gratuites.<br/><p> <br/>\nL'association prend en charge sur ses frais de fonctionnement les remboursements de salaires et de frais selon les mêmes bases que l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme.<br/><p> <br/>\nLa qualité d'administrateur se perd par démission, perte de la qualité de membre ou révocation de l'organisation représentée ou révocation prononcée par le conseil d'administration.<br/><p> <br/>\nL'administrateur sortant est, pour la durée du mandat restant à courir, remplacé dans les meilleurs délais par l'organisation qui l'avait désigné.</p><p align=\"center\"><br/>\n8.2. Réunions et délibérations</p><p align=\"left\"><br/>\nLe conseil d'administration se réunit au moins deux fois par an sur convocation du président ou sur demande d'au moins un quart de ses membres.<br/><p> <br/>\nLes convocations sont adressées au moins 15 jours avant la réunion et comportent le lieu, la date et l'ordre du jour.<br/><p> <br/>\nChaque représentant dispose d'une voix.<br/><p> <br/>\nEn cas d'empêchement, chaque représentant peut se faire représenter par un autre représentant du même collège. Un représentant ne peut détenir plus de deux procurations.<br/><p> <br/>\nLe conseil d'administration ne peut valablement délibérer que si la moitié des représentants est présent ou représenté.<br/><p> <br/>\nLes décisions sont prises à la majorité simple des voix exprimées par les représentants présents ou représentés.<br/><p> <br/>\nLes délibérations du conseil d'administration sont constatées dans des comptes rendus conservés au siège de l'association et signés par un représentant de chaque collège ayant assisté à la réunion.</p><p align=\"center\"><br/>\n8.3. Attributions</p><p align=\"left\"><br/>\nLe conseil d'administration dispose des pouvoirs les plus étendus pour administrer et gérer l'association en toutes circonstances.<br/><p> <br/>\nA cet effet, il :<br/><p> <br/>\n– définit les modalités d'appel de la contribution pour le paritarisme ;<br/>\n– fixe la cotisation des membres ;<br/>\n– se prononce sur l'adhésion ou la perte de la qualité de membre ;<br/>\n– suit et contrôle la collecte de la contribution ;<br/>\n– détermine et suit la répartition des dotations budgétaires ;<br/>\n– prend connaissance du bilan annuel de l'utilisation des dotations budgétaires par chacun des bénéficiaires ;<br/>\n– définit le plan annuel des travaux et études paritaires financés par dotation budgétaire ;<br/>\n– arrête les comptes annuels ;<br/>\n– établit les ordres du jour des assemblées ;<br/>\n– peut établir un règlement intérieur.<br/><p> <br/>\nL'énumération ci-dessus n'est pas limitative et le conseil d'administration peut prendre toute décision relative à des actes d'administration et de dispositions qui ne sont pas réservés à l'assemblée générale.</p><p align=\"center\"><br/>\n8.4. Bureau</p><p align=\"left\"><br/>\nLe conseil d'administration élit pour 2 ans parmi le ou les candidats proposés par le collège concerné un président et un trésorier.<br/><p> <br/>\nLe président doit être choisi alternativement dans le collège patronal ou le collège salariés et le trésorier doit être issu du collège auquel n'appartient pas le président.<br/><p> <br/>\nPour la première mandature, la présidence est assurée par le collège patronal.<br/><p> <br/>\nLe président conduit les débats du conseil d'administration et de l'assemblée générale.<br/><p> <br/>\nIl assure le fonctionnement de l'association conformément aux statuts et fait ouvrir au nom de l'association tout compte bancaire.<br/><p> <br/>\nIl représente l'association dans tous les actes de la vie civile, et a notamment qualité pour agir et représenter l'association en justice tant en demande qu'en défense.<br/><p> <br/>\nLe trésorier est chargé du contrôle de la régularité des opérations financières de l'association. Il établit et présente devant le conseil d'administration et l'assemble générale les comptes de l'exercice.<br/><p> <br/>\nSont également élus par le conseil d'administration :<br/><p> <br/>\n– un vice-président, pouvant remplacer le président en cas d'indisponibilité. Le vice-président est issu du même collège que le président ;<br/>\n– un trésorier adjoint pouvant remplacer le trésorier en cas d'indisponibilité. Le trésorier adjoint est issu du même collège que le trésorier.<br/><p> <br/>\nLa comptabilité est tenue conformément aux principes comptables par la Fédération de la plasturgie.</p><p></p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Conseil d'administration",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484206",
-                    "num": "9",
-                    "intOrdre": 5767157,
-                    "id": "KALIARTI000026484206",
-                    "content": "<p align=\"left\"><br/>Les présents statuts peuvent être modifiés sur proposition du conseil d'administration et soumis à l'approbation de l'assemble générale extraordinaire. La majorité requise est la majorité des deux tiers des suffrages exprimés.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Modification des statuts",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484207",
-                    "num": "10",
-                    "intOrdre": 6291444,
-                    "id": "KALIARTI000026484207",
-                    "content": "<p align=\"left\"><br/>En cas de dénonciation de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme, une assemblée générale extraordinaire sera convoquée aux fins de statuer sur la dissolution de l'association. L'actif, s'il y a lieu, sera dévolu à une association ayant un objet identique ou similaire.</p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "surtitre": "Dissolution",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "type": "article",
-                  "data": {
-                    "cid": "KALIARTI000026484208",
-                    "intOrdre": 6815731,
-                    "id": "KALIARTI000026484208",
-                    "content": "<p>Annexe III</p><p><br/>\nModalité de décompte des frais dans le cadre de la clause de sauvegarde prévue à l'article 10<br/><p> <br/>\nModalités d'indemnisation des frais de voyage, de séjour et temps de prise en charge</p><p>a) Frais de voyage<br/><p> <br/>\nLe voyage aller et retour sera remboursé sur la base du tarif SNCF en seconde classe selon justificatif.<br/><p> <br/>\nSi le voyage doit s'effectuer de nuit, le remboursement tiendra compte :</p><p>– soit de wagons-lits de 2e classe ;<br/>\n– soit de couchettes 2e classe.<br/><p> <br/>\nLes suppléments ainsi que les réservations existant pour certains trains seront pris en charge sur justificatif. Lorsque le représentant syndical utilise, pour convenances personnelles, un autre moyen de transport celui-ci sera remboursé sur la base du tarif SNCF 2e classe de ville à ville pour le trajet le plus direct. Dans le cas où le représentant syndical effectuerait un trajet différent pour des facilités de transport, le remboursement sera effectué sur les mêmes bases.<br/><p> <br/>\nPour Paris et la région parisienne (rayon de 100 km autour de Paris), les frais de transport SNCF de ville à ville seront remboursés 1 ou 2 fois selon que le salarié a 1 ou 2 journées de participation.<br/><p> <br/>\nSi l'accès à la gare de départ entraîne des frais (bus, car, etc.), ceux-ci seront remboursés dans la limite de 1,5 fois le minimum garanti (MIG). Il en sera de même pour le voyage de retour.<br/><p> <br/>\nb) Frais de séjour<br/><p> <br/>\n1 repas (midi ou soir) = MIG (minimum garanti) × 8<br/><p> <br/>\n1 nuit + petit déjeuner = MIG × 16<br/><p> <br/>\nCes remboursements seront appréciés aux frais réels et sur justificatif dans la limite du tableau ci-après.</p><p></p><center><table border=\"1\"><tbody><tr><td colspan=\"4\" align=\"center\">Paritaire plénière</td></tr><tr><td></td><td></td><td align=\"center\">Demi-journée</td><td align=\"center\">Journée</td></tr><tr><td align=\"center\">Lieu de résidence</td><td align=\"center\">Paris et région parisienne<br/>\n\t\t\tRayon de 100 km</td><td align=\"center\">8 (*)</td><td align=\"center\">Sans préparatoire : 8<br/>\n\t\t\tAvec préparatoire : 16</td></tr><tr><td></td><td align=\"center\">Province</td><td align=\"center\">30</td><td align=\"center\">Sans préparatoire : 30<br/>\n\t\t\tAvec préparatoire : 46</td></tr><tr><td colspan=\"4\" align=\"center\">Paritaire technique</td></tr><tr><td align=\"center\">Lieu de résidence</td><td align=\"center\">Paris et région parisienne<br/>\n\t\t\tRayon de 100 km</td><td align=\"center\">8</td><td align=\"center\">8</td></tr><tr><td></td><td align=\"center\">Province</td><td align=\"center\">16</td><td align=\"center\">30</td></tr><tr><td colspan=\"4\" align=\"center\">(*) MIG : minimum garanti.</td></tr></tbody></table></center><p></p><p></p>",
-                    "etat": "VIGUEUR_ETEN",
-                    "lstLienModification": [
-                      {
-                        "textCid": "JORFTEXT000026812000",
-                        "textTitle": "Arrêté du 19 décembre 2012 - art. 17, v. init.",
-                        "linkType": "ETEND",
-                        "linkOrientation": "cible",
-                        "articleNum": "17",
-                        "articleId": "JORFARTI000026812066",
-                        "natureText": "ARRETE",
-                        "datePubliTexte": "2012-12-23",
-                        "dateSignaTexte": "2012-12-19",
-                        "dateDebutCible": "2999-01-01"
-                      }
-                    ]
-                  }
+                    }
+                  ]
                 }
               ]
             }
@@ -22310,6 +22322,92 @@
                     "dateDebutCible": "2999-01-01"
                   }
                 ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "data": {
+            "cid": "KALITEXT000055221470",
+            "title": "Accord du 16 juillet 2026 relatif à la protection des représentants syndicaux contre le licenciement",
+            "id": "KALITEXT000055221470",
+            "etat": "VIGUEUR_NON_ETEN",
+            "modifDate": "2026-10-15"
+          },
+          "children": [
+            {
+              "type": "section",
+              "data": {
+                "cid": "KALISCTA000055221473",
+                "intOrdre": 524287,
+                "title": "Préambule",
+                "id": "KALISCTA000055221473",
+                "etat": "VIGUEUR_NON_ETEN"
+              },
+              "children": [
+                {
+                  "type": "article",
+                  "data": {
+                    "cid": "KALIARTI000055221482",
+                    "intOrdre": 524287,
+                    "id": "KALIARTI000055221482",
+                    "content": "<p align=\"left\">Les organisations syndicales et patronales représentatives de la branche de la plasturgie réaffirment leur attachement au dialogue social de branche.</p><p align=\"left\">Depuis de nombreuses années, la branche s'est dotée de moyens spécifiques destinés à favoriser l'exercice du paritarisme, notamment à travers l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme dans la branche plasturgie qui organise les modalités de participation des représentants des organisations syndicales de salariés représentatives aux instances paritaires de branche ainsi que les conditions de prise en charge de leur rémunération et frais dans l'exercice de leurs missions.</p><p align=\"left\">Les organisations syndicales et patronales représentatives de la branche ont souhaité compléter les dispositions légales et conventionnelles afin de renforcer leur protection contre le licenciement pendant la durée de leur mandat ainsi qu'au terme de celui-ci.</p><p align=\"left\">Le présent accord s'inscrit dans une démarche de sécurisation du dialogue social de branche et de promotion d'un paritarisme efficace, équilibré et responsable. Il a pour objet de compléter les dispositions légales et conventionnelles existantes en prévoyant des garanties particulières applicables aux représentants syndicaux désignés pour participer aux instances paritaires plénières de la branche de la plasturgie.</p>",
+                    "etat": "VIGUEUR_NON_ETEN",
+                    "lstLienModification": []
+                  }
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221474",
+                "num": "1er",
+                "intOrdre": 1048574,
+                "id": "KALIARTI000055221474",
+                "content": "<p align=\"left\"><br/>Les dispositions du présent accord viennent compléter les dispositions du chapitre II « Fonctionnement du paritarisme » de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme dans la branche de la plasturgie.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221475",
+                "num": "2",
+                "intOrdre": 1572861,
+                "id": "KALIARTI000055221475",
+                "content": "<p align=\"left\"><br/>Le champ d'application du présent accord est celui de la convention collective nationale de la plasturgie défini par l'accord du 1er juillet 1960 modifié par les avenants du 6 janvier 1961 et du 15 juin 1977.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Champ d'application de l'accord",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221476",
+                "num": "3",
+                "intOrdre": 2097148,
+                "id": "KALIARTI000055221476",
+                "content": "<p align=\"left\">Les salariés désignés pour siéger dans les instances visées au présent accord bénéficient de la protection contre le licenciement pendant 12 mois suivant la date de la convocation à la dernière réunion paritaire plénière.</p><p align=\"left\">Les réunions paritaires plénières sont les suivantes :<br/>\n– les réunions citées à l'article 6 de l'accord du 20 juin 2012 sur le financement et le fonctionnement du paritarisme dans la branche de la plasturgie ;<br/>\n– les réunions paritaires plénières de l'OPCO 2i ;<br/>\n– les jurys paritaires de certification de branche, interbranche (CQP, CCP…) et réunions associées ;<br/>\n– les réunions faisant l'objet d'une prise en charge par l'association de gestion du paritarisme dans la plasturgie (AGPP).</p><p align=\"left\">Au cas où le licenciement d'un salarié participant aux réunions paritaires plénières de branche est envisagé, l'employeur devra donc obtenir l'autorisation préalable de l'inspection du travail.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Protection contre le licenciement des salariés présents en branche",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055221477",
+                "num": "4",
+                "intOrdre": 2621435,
+                "id": "KALIARTI000055221477",
+                "content": "<p align=\"left\">Le présent avenant est conclu pour une durée indéterminée.</p><p align=\"left\">Les parties signataires conviennent que les dispositions du présent avenant ne justifient pas de prévoir des dispositions spécifiques pour les entreprises de moins de 50 salariés.</p><p align=\"left\">Le présent avenant pourra être révisé ou dénoncé dans les conditions prévues par le code du travail.</p><p align=\"left\">Le présent avenant a été signé en autant d'exemplaires originaux que de parties, plus deux exemplaires pour les formalités de dépôt. Dès lors qu'il n'aura pas fait l'objet d'une opposition régulièrement exercée, le présent accord fera l'objet par la partie la plus diligente :<br/>\n– d'un dépôt dans les conditions prévues par les <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901675&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2231-6\">articles L. 2231-6</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000018485207&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. D2231-2\">D. 2231-2 du code du travail</a> ;<br/>\n– d'une demande d'extension dans les conditions fixées aux <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006195694&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Sous-section 3 : Procédures d'extension et d'él...\">articles L. 2261-24 et suivants du code du travail</a>.</p><p align=\"left\">Il entrera en vigueur au lendemain de son dépôt auprès des services compétents.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Durée et entrée en vigueur de l'accord",
+                "lstLienModification": []
               }
             }
           ]
