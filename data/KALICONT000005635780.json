@@ -29889,7 +29889,7 @@
                 "cid": "KALIARTI000046599552",
                 "intOrdre": 6291444,
                 "id": "KALIARTI000046599552",
-                "content": "<p align=\"left\">Le présent accord est conclu pour une durée déterminée de 4 ans et entrera en vigueur le lendemain du jour de son dépôt auprès des autorités compétentes.</p><p align=\"left\">Les partenaires sociaux se réuniront trois ans après l'entrée en vigueur de cet accord afin d'examiner les éventuelles modifications à apporter au présent accord, compte tenu notamment des observations formulées et des évolutions constatées par le GTPS.</p><p align=\"left\">Une négociation est engagée au plus tard six mois avant l'expiration de l'accord. Il sera présenté à l'extension auprès du ministre chargé des relations du travail.</p>",
+                "content": "<p></p><p align=\"left\">Le présent accord est conclu pour une durée déterminée de 4 ans et entrera en vigueur le lendemain du jour de son dépôt auprès des autorités compétentes.</p><p align=\"left\">Les partenaires sociaux se réuniront trois ans après l'entrée en vigueur de cet accord afin d'examiner les éventuelles modifications à apporter au présent accord, compte tenu notamment des observations formulées et des évolutions constatées par le GTPS.</p><p align=\"left\">Une négociation est engagée au plus tard six mois avant l'expiration de l'accord. Il sera présenté à l'extension auprès du ministre chargé des relations du travail.</p><p align=\"left\"><font color=\"#808080\"><em>Nota : L'accord relatif à la sécurité des personnes et des biens dans les points de vente bancaires signé le 8 septembre 2022 est prorogé pour une durée de deux ans à compter du 9 septembre 2026. (<a href=\"/affichIDCC.do?cidTexte=KALITEXT000055249380&categorieLien=cid\" title=\"Prorogation de l'accord du 8 septembre 2022 (VNE)\">Avenant du 11 septembre 2026</a> - art. 1er - BOCC 2026-44)</em></font></p><p></p>",
                 "etat": "VIGUEUR_ETEN",
                 "surtitre": "11. Durée de l'accord",
                 "lstLienModification": [
@@ -33101,6 +33101,80 @@
                   }
                 }
               ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "data": {
+            "cid": "KALITEXT000055249380",
+            "title": "Avenant du 11 septembre 2026 portant prorogation de l'accord du 8 septembre 2022 relatif à la sécurité des personnes et des biens dans les points de vente bancaires",
+            "id": "KALITEXT000055249380",
+            "etat": "VIGUEUR_NON_ETEN",
+            "modifDate": "2026-10-29"
+          },
+          "children": [
+            {
+              "type": "section",
+              "data": {
+                "cid": "KALISCTA000055249383",
+                "intOrdre": 524287,
+                "title": "Préambule",
+                "id": "KALISCTA000055249383",
+                "etat": "VIGUEUR_NON_ETEN"
+              },
+              "children": [
+                {
+                  "type": "article",
+                  "data": {
+                    "cid": "KALIARTI000055249388",
+                    "intOrdre": 524287,
+                    "id": "KALIARTI000055249388",
+                    "content": "<p align=\"left\">L'accord relatif à la sécurité des personnes et des biens dans les points de vente bancaires signé le 8 septembre 2022 a été conclu pour une durée déterminée de quatre ans.</p><p align=\"left\">Au regard du calendrier des négociations fixé par les partenaires sociaux, ceux-ci conviennent, par le présent avenant, de proroger la durée de l'accord précité.</p>",
+                    "etat": "VIGUEUR_NON_ETEN",
+                    "lstLienModification": []
+                  }
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055249384",
+                "num": "1er",
+                "intOrdre": 1048574,
+                "id": "KALIARTI000055249384",
+                "content": "<p align=\"left\"><br/>L'<a href=\"/affichIDCC.do?cidTexte=KALITEXT000046599531&categorieLien=cid\" title=\"Sécurité des personnes et des biens dans les points de vente bancaires (VE)\">accord relatif à la sécurité des personnes et des biens dans les points de vente bancaires signé le 8 septembre 2022</a> est prorogé pour une durée de deux ans à compter du 9 septembre 2026.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Durée de la prorogation",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055249385",
+                "num": "2",
+                "intOrdre": 1572861,
+                "id": "KALIARTI000055249385",
+                "content": "<p align=\"left\"><br/>Les partenaires sociaux se réuniront au plus tard six mois avant la fin de cette prorogation dans la perspective de l'ouverture d'une nouvelle négociation.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Engagement des parties",
+                "lstLienModification": []
+              }
+            },
+            {
+              "type": "article",
+              "data": {
+                "cid": "KALIARTI000055249386",
+                "num": "3",
+                "intOrdre": 2097148,
+                "id": "KALIARTI000055249386",
+                "content": "<p align=\"left\">Cet avenant entrera en vigueur le lendemain du jour de son dépôt auprès des autorités compétentes. Le présent avenant sera présenté pour extension auprès du ministère en charge du travail.</p><p align=\"left\">Les signataires conviennent que le contenu du présent avenant ne justifie pas de prévoir des dispositions spécifiques types telles que prévues à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000035608942&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2261-23-1\">article L. 2261-23-1 du code du travail</a> pour les entreprises de moins de 50 salariés.</p>",
+                "etat": "VIGUEUR_NON_ETEN",
+                "surtitre": "Entrée en vigueur, publicité et dépôt",
+                "lstLienModification": []
+              }
             }
           ]
         }
